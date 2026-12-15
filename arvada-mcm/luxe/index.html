@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#14203A">
+<title>Guest Compendium · Rockhopper Stays</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14203A;--ink2:#1C2B4A;--champ:#C8A35A;--champ2:#E2C98F;--ivory:#FAF7F1;--sand:#EFE9DD;--stone:#6B6F78;--line:#DCD4C4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--ivory);color:var(--ink);font:300 16px/1.75 Jost,system-ui,sans-serif;-webkit-text-size-adjust:100%;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;margin:0;line-height:1.05;text-wrap:balance}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}
+.k{font:400 11px/1.4 Jost,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--champ)}
+.rule{width:44px;height:1px;background:var(--champ);margin:18px 0}
+.fade{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
+.fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.fade{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;height:100svh;min-height:600px;color:var(--ivory);overflow:hidden;background:var(--ink)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:kb 14s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,32,58,.55),rgba(20,32,58,.05) 35%,rgba(20,32,58,.35) 60%,rgba(20,32,58,.92))}
+.hero .in{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;padding-top:calc(26px + env(safe-area-inset-top,0px));padding-bottom:calc(34px + env(safe-area-inset-bottom,0px))}
+.mark{display:flex;justify-content:space-between;align-items:center}
+.mark .n{display:flex;align-items:center;gap:12px;font:500 22px "Cormorant Garamond",serif;letter-spacing:.06em}
+.mark .k{color:var(--champ2)}
+@media(max-width:480px){.mark .k{display:none}}
+.hero .ttl{margin-top:auto;text-align:center}
+.hero h1{font-size:clamp(54px,11vw,118px);font-weight:400;letter-spacing:-.01em}
+.hero h1 i{font-style:italic;color:var(--champ2)}
+.hero p{margin:14px auto 0;max-width:30em;color:#E6E1D6;font-size:16px}
+.hero .rule{margin:22px auto}
+.scroll{display:block;margin:28px auto 0;width:1px;height:46px;background:linear-gradient(var(--champ2),transparent)}
+</style>
+<header class="hero">
+  <img src="../img/hero.jpg" alt="Living room" width="1280" height="853">
+  <div class="wrap in">
+    <div class="mark">
+      <div class="n"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><path d="M34 104 V62 a26 26 0 0 1 52 0 V104 Z" fill="none" stroke="#E2C98F" stroke-width="4"/><path d="M85 58 L97 62 L85 66 Z" fill="#E2C98F"/><path d="M72 47 Q60 40 52 26" fill="none" stroke="#E2C98F" stroke-width="4" stroke-linecap="round"/><path d="M71 49 Q56 46 45 35" fill="none" stroke="#E2C98F" stroke-width="4" stroke-linecap="round"/><path d="M26 107 H94" stroke="#E2C98F" stroke-width="4" stroke-linecap="round"/></svg>Rockhopper</div>
+      <span class="k">Arvada · Colorado</span>
+    </div>
+    <div class="ttl">
+      <div class="k" style="color:var(--champ2)">Guest compendium</div>
+      <div class="rule"></div>
+      <h1>Welcome <i>home</i></h1>
+      <p>A mid-century residence with a private hot tub, cinema and game room, set between Denver, Boulder and the foothills.</p>
+      <span class="scroll" aria-hidden="true"></span>
+    </div>
+  </div>
+</header>
+
+<style>
+.strip{background:var(--ink);color:var(--ivory)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.strip .wrap>div{padding:22px 10px;text-align:center;border-left:1px solid rgba(226,201,143,.18)}
+.strip .wrap>div:first-child{border-left:0}
+.strip small{display:block;font:400 10px Jost,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--champ2)}
+.strip b{font:500 24px "Cormorant Garamond",serif}
+@media(max-width:640px){.strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.strip .wrap>div:nth-child(3){border-left:0}.strip .wrap>div:nth-child(n+3){border-top:1px solid rgba(226,201,143,.18)}}
+nav.toc{position:sticky;top:0;z-index:9;background:rgba(250,247,241,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none;padding-block:16px}
+nav.toc .wrap::-webkit-scrollbar{display:none}
+nav.toc a{flex:none;text-decoration:none;font:400 11px Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--stone)}
+nav.toc a:hover{color:var(--ink)}
+@media(min-width:900px){nav.toc .wrap{justify-content:center}}
+</style>
+<div class="strip"><div class="wrap">
+  <div><small>Arrival</small><b>4:00 pm</b></div>
+  <div><small>Departure</small><b>10:00 am</b></div>
+  <div><small>Quiet hours</small><b>10 pm – 7 am</b></div>
+  <div><small>Your hosts</small><b><a href="tel:+19839006261" style="text-decoration:none">983-900-6261</a></b></div>
+</div></div>
+<nav class="toc" aria-label="Sections"><div class="wrap">
+  <a href="#arrival">Arrival</a><a href="#residence">The residence</a><a href="#spa">Hot tub</a><a href="#etiquette">House etiquette</a><a href="#departure">Departure</a><a href="#concierge">Concierge</a><a href="#assistance">Assistance</a>
+</div></nav>
+
+<style>
+section{padding:96px 0 0}
+@media(max-width:640px){section{padding-top:72px}}
+.hd{display:grid;gap:8px;margin-bottom:40px}
+.hd h2{font-size:clamp(40px,6vw,64px)}
+.hd p{margin:6px 0 0;color:var(--stone);max-width:36em}
+.num{font:italic 400 18px "Cormorant Garamond",serif;color:var(--champ)}
+.list{border-top:1px solid var(--line)}
+.item{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:10px 40px;padding:24px 0;border-bottom:1px solid var(--line)}
+.item h3{font-size:26px}
+.item p{margin:0;color:var(--stone)}
+@media(max-width:640px){.item{grid-template-columns:1fr;padding:20px 0}.item h3{font-size:24px}}
+</style>
+<main>
+<section id="arrival" class="fade"><div class="wrap">
+  <div class="hd"><span class="num">I.</span><span class="k">Arrival</span><h2>Settling in</h2></div>
+  <div class="list">
+    <div class="item"><h3>Front door</h3><p>Keypad entry. Your personal code arrives in your check-in message and works only during your stay.</p></div>
+    <div class="item"><h3>Wi-Fi</h3><p>Details are in your check-in message. Should the connection drop, unplug the router (a white box) for thirty seconds and plug it back in.</p></div>
+    <div class="item"><h3>Parking</h3><p>Driveway and street. Please park on concrete, asphalt or gravel only, never on the lawn. The garage is not for parking. Kindly keep sidewalks, mailboxes and neighbors’ driveways clear.</p></div>
+    <div class="item"><h3>Climate</h3><p>The Nest thermostat is in the hallway. Turn the ring to adjust; it returns to its schedule on its own. Please keep it at 62°F or higher, even when you are out, and keep windows closed while the heat is on.</p></div>
+  </div>
+</div></section>
+
+<style>
+.feat{display:grid;gap:0;margin-bottom:28px;background:#fff}
+.feat img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.feat .tx{padding:34px 30px 38px;display:flex;flex-direction:column;justify-content:center}
+.feat h3{font-size:clamp(34px,4vw,44px);margin:10px 0 12px}
+.feat p{margin:0;color:var(--stone)}
+@media(min-width:820px){.feat{grid-template-columns:1.25fr 1fr}.feat img{aspect-ratio:auto;height:100%;min-height:440px}.feat.rev .ph{order:2}.feat .tx{padding:56px}}
+.duo{display:grid;gap:28px;margin-bottom:28px}
+@media(min-width:820px){.duo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.duo article{background:#fff}
+.duo img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.duo div{padding:28px 30px 32px}
+.duo h3{font-size:32px;margin:8px 0 10px}
+.duo p{margin:0;color:var(--stone)}
+</style>
+<section id="residence" class="fade"><div class="wrap">
+  <div class="hd"><span class="num">II.</span><span class="k">The residence</span><h2>Make yourselves at home</h2></div>
+  <article class="feat"><div class="ph"><img src="../img/theater.jpg" alt="Private cinema with recliners" width="1000" height="666"></div><div class="tx"><span class="k">Lower level</span><h3>The cinema</h3><p>Eight recliners, an 85-inch screen and surround sound. We kindly ask that the volume stays moderate after 10:00 pm.</p></div></article>
+  <article class="feat rev"><div class="ph"><img src="../img/gameroom.jpg" alt="Game room with pool table" width="1000" height="666"></div><div class="tx"><span class="k">Lower level</span><h3>The game room</h3><p>A pool table that converts to ping pong, a 12-in-1 arcade and a poker table for eight. Please return the cues to the rack when you finish.</p></div></article>
+  <div class="duo">
+    <article><img src="../img/kitchen.jpg" alt="Kitchen island" width="1000" height="666"><div><span class="k">Kitchen</span><h3>Coffee &amp; kitchen</h3><p>A quartz island, air fryer, rice cooker and crock pot. Coffee and basics are stocked for you.</p></div></article>
+    <article><img src="../img/dining.jpg" alt="Dining table beneath a mountain mural" width="1000" height="666"><div><span class="k">Dining</span><h3>A table for fourteen</h3><p>A nine-foot table beneath our mountain mural, made for long breakfasts and game nights.</p></div></article>
+  </div>
+  <article class="feat"><div class="ph"><img src="../img/backyard.jpg" alt="Backyard patio and lawn games" width="1400" height="933"></div><div class="tx"><span class="k">Outdoors</span><h3>The garden</h3><p>A fenced yard with the hot tub, grill, shaded patio and lawn games: giant Jenga, giant Connect 4, cornhole, bocce, tetherball, horseshoes and outdoor ping pong. Please turn the grill off after each use.</p></div></article>
+</div></section>
+
+<style>
+.spa{margin-top:96px;background:var(--ink);color:var(--ivory);padding:96px 0}
+.spa section{padding:0}
+.spa .hd p,.spa .item p{color:#C8C9CF}
+.spa .list,.spa .item{border-color:rgba(226,201,143,.22)}
+.spa .item h3{color:var(--champ2)}
+.aside{margin-top:36px;padding:26px 28px;border:1px solid rgba(226,201,143,.4)}
+.aside p{margin:0;color:#E6E1D6}
+.aside b{font:500 22px "Cormorant Garamond",serif;color:var(--champ2);display:block;margin-bottom:4px}
+</style>
+<div class="spa"><section id="spa" class="fade"><div class="wrap">
+  <div class="hd"><span class="num">III.</span><span class="k">Hot tub</span><h2>Soak, safely</h2><p>Professionally balanced and tested between every stay.</p></div>
+  <div class="list">
+    <div class="item"><h3>The cover</h3><p>Close and clip the cover each time you step out. It keeps the water warm and children safe.</p></div>
+    <div class="item"><h3>Little ones</h3><p>Children may use the hot tub only with an adult beside them.</p></div>
+    <div class="item"><h3>No glass</h3><p>Plastic cups only. Broken glass means draining the tub.</p></div>
+    <div class="item"><h3>Shower first</h3><p>Please skip lotions, oils and bubble bath; they cloud the water.</p></div>
+    <div class="item"><h3>Know when to skip it</h3><p>Not if you are pregnant, have a heart condition or have been drinking. Limit each soak to 15–20 minutes.</p></div>
+    <div class="item"><h3>Leave it to us</h3><p>Please don’t add chemicals.</p></div>
+  </div>
+  <div class="aside"><b>Warmer or cooler?</b><p>The temperature is set from our app. Message us or text 983-900-6261 and we will adjust it for you. The hot tub rests from 10:00 pm to 7:00 am, out of respect for our neighbors.</p></div>
+</div></section></div>
+
+<section id="etiquette" class="fade"><div class="wrap">
+  <div class="hd"><span class="num">IV.</span><span class="k">House etiquette</span><h2>A few gentle requests</h2></div>
+  <div class="list">
+    <div class="item"><h3>Registered guests</h3><p>Only guests on the reservation may stay overnight. Daytime visitors: no more than six beyond registered guests.</p></div>
+    <div class="item"><h3>No parties or events</h3><p>Weddings, ticketed events and large gatherings are not permitted.</p></div>
+    <div class="item"><h3>Quiet hours</h3><p>10:00 pm to 7:00 am. Sound carries in this neighborhood, so please keep outdoor voices and music low.</p></div>
+    <div class="item"><h3>Smoke-free</h3><p>No smoking or vaping indoors or anywhere on the property. Marijuana may not be used in public or on the property.</p></div>
+    <div class="item"><h3>Pets welcome</h3><p>Up to two, with the pet fee. Please keep them off beds and furniture and pick up after them in the yard.</p></div>
+    <div class="item"><h3>The fireplace</h3><p>Decorative only. Please do not light it. No fireworks at any time.</p></div>
+    <div class="item"><h3>Exterior cameras</h3><p>A video doorbell at the front door, one above the garage facing the driveway, and two more outside. There are no cameras inside the home.</p></div>
+  </div>
+</div></section>
+
+<style>
+.dep{display:grid;gap:40px}
+@media(min-width:860px){.dep{grid-template-columns:1.2fr 1fr;align-items:start}}
+.cl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.cl li{display:grid;grid-template-columns:28px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.cl li::before{content:"";width:18px;height:18px;margin-top:6px;border:1px solid var(--champ);transform:rotate(45deg)}
+.cl b{display:block;font:500 23px/1.2 "Cormorant Garamond",serif;margin-bottom:2px}
+.cl span{color:var(--stone)}
+.note{background:var(--sand);padding:30px}
+.note h3{font-size:28px;margin:8px 0 10px}
+.note p{margin:0 0 18px;color:var(--stone)}
+.note p:last-child{margin:0}
+</style>
+<section id="departure" class="fade"><div class="wrap">
+  <div class="hd"><span class="num">V.</span><span class="k">Departure by 10:00 am</span><h2>Before you go</h2><p>About ten minutes. There is no need to wash anything or strip the beds.</p></div>
+  <div class="dep">
+    <ul class="cl">
+      <li><div><b>Dishes</b><span>Place used dishes in the dishwasher.</span></div></li>
+      <li><div><b>Trash &amp; recycling</b><span>Bag all trash for the black cart in the garage; recycling goes loose in the blue cart.</span></div></li>
+      <li><div><b>Hot tub</b><span>Close the cover and lock both clips.</span></div></li>
+      <li><div><b>Lights &amp; screens</b><span>Turn off lights, TVs and the cinema system.</span></div></li>
+      <li><div><b>Lock up</b><span>Close and lock all windows and the back door. Close the front door, then press the lock button at the bottom right of the keypad.</span></div></li>
+    </ul>
+    <div class="note">
+      <span class="k">With thanks</span>
+      <h3>Safe travels home</h3>
+      <p>It was a joy having you at Rockhopper Stays. We hope to welcome you back soon.</p>
+      <p>Carts full? Text us, and please don’t leave bags outside the carts. After a snowfall our service clears the walkways; if you spot ice, let us know right away.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.cc{display:grid;gap:28px}
+@media(min-width:820px){.cc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grp h3{font-size:30px;margin-bottom:8px}
+.pl{border-top:1px solid var(--line)}
+.pl>div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.pl b{display:block;font-weight:400;color:var(--ink)}
+.pl span{display:block;font-size:14px;color:var(--stone)}
+.pl em{font:italic 400 18px "Cormorant Garamond",serif;color:var(--champ);white-space:nowrap}
+.cc .wide{grid-column:1/-1}
+.cc img{width:100%;aspect-ratio:21/9;object-fit:cover}
+</style>
+<section id="concierge" class="fade"><div class="wrap">
+  <div class="hd"><span class="num">VI.</span><span class="k">Concierge</span><h2>Our favorite places</h2></div>
+  <div class="cc">
+    <div class="grp"><h3>Provisions</h3><div class="pl">
+      <div><div><b>King Soopers Marketplace</b><span>Across the street · 6 am–11 pm</span></div><em>0.2 mi</em></div>
+      <div><div><b>Natural Grocers</b><span>Organic and bulk foods</span></div><em>0.5 mi</em></div>
+      <div><div><b>Target</b><span>8 am–10 pm</span></div><em>0.5 mi</em></div>
+      <div><div><b>Sprouts Farmers Market</b><span>Produce and bakery</span></div><em>0.6 mi</em></div>
+      <div><div><b>Post office (USPS)</b><span>Weekdays and Saturday morning</span></div><em>0.6 mi</em></div>
+    </div></div>
+    <div class="grp"><h3>Coffee &amp; breakfast</h3><div class="pl">
+      <div><div><b>Sweet Bloom Coffee</b><span>Great pastries</span></div><em>0.6 mi</em></div>
+      <div><div><b>Lost Coffee</b><span>Local roaster</span></div><em>0.8 mi</em></div>
+      <div><div><b>George’s Cafe</b><span>Breakfast and lunch, 6 am–2:30 pm</span></div><em>2 mi</em></div>
+    </div></div>
+    <div class="wide"><img src="../img/bocce.jpg" alt="Bocce balls on the lawn" width="1000" height="666"></div>
+    <div class="grp"><h3>Dining in Olde Town</h3><div class="pl">
+      <div><div><b>Stone Cellar Bistro</b><span>Farm-to-table. Reserve; closed Sun–Mon</span></div><em>7 min</em></div>
+      <div><div><b>Teocalli Cocina</b><span>Mexican, fully gluten-free</span></div><em>7 min</em></div>
+      <div><div><b>Lady Nomada</b><span>Baja-style tacos and margaritas</span></div><em>7 min</em></div>
+      <div><div><b>Spice Room</b><span>Indian; reserve on weekends</span></div><em>7 min</em></div>
+      <div><div><b>Bread Winner’s Cafe</b><span>Brunch, Tuesday to Sunday until 2 pm</span></div><em>7 min</em></div>
+    </div></div>
+    <div class="grp"><h3>Excursions</h3><div class="pl">
+      <div><div><b>Standley Lake</b><span>Lakeside trails and sunset views</span></div><em>10 min</em></div>
+      <div><div><b>Downtown Denver</b><span>Or the G Line train from Olde Town</span></div><em>20 min</em></div>
+      <div><div><b>Golden &amp; Red Rocks</b><span>Main street, creek and the amphitheater</span></div><em>25 min</em></div>
+      <div><div><b>Boulder</b><span>Pearl Street and the Flatirons</span></div><em>25 min</em></div>
+    </div></div>
+  </div>
+  <p style="color:var(--stone);margin-top:28px">This is a residential street. The City of Arvada Good Neighbor Guide in the printed binder at the house covers noise, parking, pets and fire rules.</p>
+</div></section>
+
+<style>
+.sos{display:flex;align-items:center;gap:22px;border:1px solid #9E2B25;padding:22px 26px;margin-bottom:28px}
+.sos a{flex:none;font:500 54px/1 "Cormorant Garamond",serif;color:#9E2B25;text-decoration:none}
+.sos p{margin:0}
+.ph2 a{flex:none;font-style:normal;text-decoration:none;color:var(--ink);font:400 16px Jost,sans-serif;white-space:nowrap}
+</style>
+<section id="assistance" class="fade"><div class="wrap">
+  <div class="hd"><span class="num">VII.</span><span class="k">Assistance</span><h2>In an emergency</h2></div>
+  <div class="sos"><a href="tel:911">911</a><p><b style="font-weight:500">Call 911 first.</b> The street address is in your check-in message and posted at the entry table.</p></div>
+  <div class="cc">
+    <div class="grp"><h3>Who to call</h3><div class="pl ph2">
+      <div><div><b>Your hosts</b><span>Call or text, any time</span></div><a href="tel:+19839006261">983-900-6261</a></div>
+      <div><div><b>Arvada Police</b><span>Non-emergency</span></div><a href="tel:+17208986900">720-898-6900</a></div>
+      <div><div><b>Poison Control</b></div><a href="tel:+18002221222">1-800-222-1222</a></div>
+      <div><div><b>Gas leak · Xcel Energy</b><span>Leave the house, then call</span></div><a href="tel:+18008952999">1-800-895-2999</a></div>
+      <div><div><b>UCHealth ER · Arvada</b></div><a href="tel:+17203906200">720-390-6200</a></div>
+    </div></div>
+    <div class="grp"><h3>Where to find</h3><div class="pl">
+      <div><div><b>First aid kit</b><span>Facing the kitchen, the left cabinet next to the brooms</span></div></div>
+      <div><div><b>Fire extinguishers</b><span>Kitchen · lower level, by the stairs</span></div></div>
+      <div><div><b>Water shut-off</b><span>Laundry area</span></div></div>
+      <div><div><b>Breaker panel</b><span>Outside, back wall by the air conditioner</span></div></div>
+      <div><div><b>Smoke &amp; CO alarms</b><span>Every bedroom, hallway and level</span></div></div>
+      <div><div><b>Getting out</b><span>Main level: front and back doors. Lower level: stairs up to the front door. If blocked, use a bedroom window.</span></div></div>
+    </div></div>
+  </div>
+  <p style="margin-top:24px"><b style="font-weight:500">Get out, stay out.</b> <span style="color:var(--stone)">If an alarm sounds, leave right away and call 911 from outside.</span></p>
+</div></section>
+</main>
+
+<style>
+footer{margin-top:110px;background:var(--ink);color:#C8C9CF;text-align:center;padding:80px 0 calc(56px + env(safe-area-inset-bottom,0px))}
+footer h2{font-size:clamp(34px,5vw,52px);font-style:italic;font-weight:400;color:var(--ivory)}
+footer .rule{margin:24px auto}
+footer small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--champ2)}
+</style>
+<footer><div class="wrap">
+  <svg width="54" height="54" viewBox="0 0 120 120" aria-hidden="true" style="margin:0 auto 22px;display:block"><path d="M34 104 V62 a26 26 0 0 1 52 0 V104 Z" fill="none" stroke="#E2C98F" stroke-width="3.5"/><path d="M85 58 L97 62 L85 66 Z" fill="#E2C98F"/><path d="M72 47 Q60 40 52 26" fill="none" stroke="#E2C98F" stroke-width="3.5" stroke-linecap="round"/><path d="M71 49 Q56 46 45 35" fill="none" stroke="#E2C98F" stroke-width="3.5" stroke-linecap="round"/><path d="M26 107 H94" stroke="#E2C98F" stroke-width="3.5" stroke-linecap="round"/></svg>
+  <h2>Thank you for staying with us</h2>
+  <div class="rule"></div>
+  <small>Rockhopper Stays · Arvada STR permit STR26-00484</small>
+</div></footer>
+
+<script>
+{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.fade').forEach(el=>io.observe(el))}
+</script>
+</body>
+</html>
