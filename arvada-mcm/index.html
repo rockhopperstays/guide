@@ -70,6 +70,7 @@ nav.toc a{flex:none;text-decoration:none;font:600 14px Outfit,sans-serif;border:
 nav.toc a:hover{border-color:var(--navy)}
 @media(min-width:760px){nav.toc .wrap{flex-wrap:wrap;justify-content:center;overflow:visible}}
 section{padding:64px 0 8px}
+@media(max-width:600px){section{padding-top:48px}section h2{margin-bottom:18px}.card,.ph div{padding:16px}.card h3,.ph h3{font-size:20px}.ic{width:36px;height:36px;margin-bottom:10px}.calls .row a{font-size:15px}.sos{padding:16px}.sos a{font-size:40px}.card:has(.ic){display:grid;grid-template-columns:36px 1fr;column-gap:14px;align-items:start}.card:has(.ic) .ic{grid-row:1/span 3;margin:0}.card:has(.ic)>*:not(.ic){grid-column:2}}
 .eb{font:700 13px Outfit,sans-serif;color:var(--amber);margin-bottom:6px}
 section h2{font-size:clamp(32px,5vw,44px);font-weight:800;letter-spacing:-.5px;margin-bottom:24px}
 .grid{display:grid;gap:14px}
@@ -100,22 +101,22 @@ section h2{font-size:clamp(32px,5vw,44px);font-weight:800;letter-spacing:-.5px;m
 
 <style>
 .ph{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-.ph img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.ph img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .ph div{padding:18px 20px 20px}
 .ph h3{font-size:22px;font-weight:700;margin-bottom:6px}
 .ph p{margin:0;color:var(--muted);font-size:15px}
 .wide{grid-column:1/-1}
-@media(min-width:680px){.wide{display:grid;grid-template-columns:1.25fr 1fr}.wide img{height:100%;aspect-ratio:auto}.wide div{align-self:center;padding:28px}}
+@media(min-width:680px){.wide{display:grid;grid-template-columns:1.25fr 1fr}.wide img{height:100%;aspect-ratio:auto;min-height:320px}.wide div{align-self:center;padding:28px}}
 </style>
 <section id="home"><div class="wrap">
   <div class="eb">The home</div>
   <h2>Make yourselves comfortable</h2>
   <div class="grid g2">
-    <article class="ph"><img src="img/theater.jpg" alt="Home theater with recliners" loading="lazy" width="1000" height="666"><div><h3>Movie theater</h3><p>Lower level. Eight recliners, an 85-inch screen and surround sound. Please keep the volume moderate after 10:00 PM.</p></div></article>
-    <article class="ph"><img src="img/gameroom.jpg" alt="Game room with pool table and arcade" loading="lazy" width="1000" height="666"><div><h3>Game room</h3><p>A pool table that converts to ping pong, a 12-in-1 arcade and a poker table for 8. Please return cues to the rack when you finish.</p></div></article>
-    <article class="ph"><img src="img/kitchen.jpg" alt="Kitchen island with bar seating" loading="lazy" width="1000" height="666"><div><h3>Kitchen and coffee</h3><p>A full kitchen with a quartz island, air fryer, rice cooker and crock pot. Coffee and basics are stocked for you.</p></div></article>
-    <article class="ph"><img src="img/dining.jpg" alt="Dining table for 14 under a mountain mural" loading="lazy" width="1000" height="666"><div><h3>Dining for 14</h3><p>A 9-foot table under our mountain mural. Big breakfasts and game nights welcome.</p></div></article>
-    <article class="ph wide"><img src="img/backyard.jpg" alt="Fenced backyard with patio table and lawn games" loading="lazy" width="1400" height="933"><div><h3>Backyard</h3><p>A fenced yard with the hot tub, BBQ, shaded patio and lawn games: giant Jenga, giant Connect 4, cornhole, bocce, tetherball, a horseshoe pit and outdoor ping pong. Please turn the grill off after each use.</p></div></article>
+    <article class="ph"><img src="img/theater.jpg" alt="Home theater with recliners" width="1000" height="666"><div><h3>Movie theater</h3><p>Lower level. Eight recliners, an 85-inch screen and surround sound. Please keep the volume moderate after 10:00 PM.</p></div></article>
+    <article class="ph"><img src="img/gameroom.jpg" alt="Game room with pool table and arcade" width="1000" height="666"><div><h3>Game room</h3><p>A pool table that converts to ping pong, a 12-in-1 arcade and a poker table for 8. Please return cues to the rack when you finish.</p></div></article>
+    <article class="ph"><img src="img/kitchen.jpg" alt="Kitchen island with bar seating" width="1000" height="666"><div><h3>Kitchen and coffee</h3><p>A full kitchen with a quartz island, air fryer, rice cooker and crock pot. Coffee and basics are stocked for you.</p></div></article>
+    <article class="ph"><img src="img/dining.jpg" alt="Dining table for 14 under a mountain mural" width="1000" height="666"><div><h3>Dining for 14</h3><p>A 9-foot table under our mountain mural. Big breakfasts and game nights welcome.</p></div></article>
+    <article class="ph wide"><img src="img/backyard.jpg" alt="Fenced backyard with patio table and lawn games" width="1400" height="933"><div><h3>Backyard</h3><p>A fenced yard with the hot tub, BBQ, shaded patio and lawn games: giant Jenga, giant Connect 4, cornhole, bocce, tetherball, a horseshoe pit and outdoor ping pong. Please turn the grill off after each use.</p></div></article>
   </div>
 </div></section>
 
@@ -236,9 +237,9 @@ section h2{font-size:clamp(32px,5vw,44px);font-weight:800;letter-spacing:-.5px;m
 
 <style>
 .sos{display:flex;align-items:center;gap:18px;background:var(--red);color:#fff;border-radius:18px;padding:18px 22px}
-.sos a{font:800 48px/1 Outfit,sans-serif;text-decoration:none}
+.sos a{flex:none;font:800 48px/1 Outfit,sans-serif;text-decoration:none}
 .calls .row{align-items:center}
-.calls .row a{font:700 16px Outfit,sans-serif;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--navy)}
+.calls .row a{flex:none;font:700 16px Outfit,sans-serif;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--navy)}
 </style>
 <section id="emergency"><div class="wrap">
   <div class="eb">Guest safety</div>
